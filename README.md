@@ -132,6 +132,9 @@ date,sleep_hours,steps,water_ml,weight_kg
 
 ## 組員
 
-- ○○○
-- ○○○
-- ○○○
+- 曾亞恩
+- 陳鈞澤
+- 李承諭
+- 張宸翰
+- 楊傑米
+- 林郁樺
