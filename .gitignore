@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+demo_data.csv
+my_health.csv
+~$*.pptx
+.DS_Store
